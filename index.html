@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Free Books by Debartho Gupta</title><meta name='description' content="Every book here is free to read online or to download in full as one PDF."><style>
+*{box-sizing:border-box} body{margin:0;background:#efe8d6;font-family:Georgia,'Times New Roman',serif;color:#2b2b22}
+header{background:#0f4a3a;color:#f4ecd4;text-align:center;padding:34px 16px 28px;border-bottom:4px double #b08a2e}
+header h1{margin:0 0 8px;font-size:30px;color:#f4ecd4} header p{margin:0;color:#d9bf73}
+main{max-width:980px;margin:0 auto;padding:26px 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.book{background:#fbf8f0;border:1px solid #d9bf73;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.book img{width:100%;aspect-ratio:210/297;object-fit:cover;border-bottom:1px solid #d9bf73;background:#0f4a3a}
+.book .b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.book h2{margin:0;font-size:19px;color:#0f4a3a} .book .by{margin:0;color:#7a6a45;font-style:italic;font-size:14px}
+.book p{margin:0;font-size:14px;line-height:1.5}
+.btns{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}
+.btn{display:inline-block;background:#0f4a3a;color:#f4ecd4;padding:10px 14px;border-radius:6px;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;font-size:14px}
+.btn.alt{background:#b08a2e}
+footer{text-align:center;font-size:13px;color:#7a6a45;padding:20px} footer a{color:#0f4a3a}
+</style></head><body><header><h1>Free Books by Debartho Gupta</h1><p>Every book here is free to read online or to download in full as one PDF.</p></header><main><div class='grid'><div class='book'><img src='books/185-misinterpretations/cover.jpg' alt='Cover of 185 Misinterpretations in Islam'><div class='b'><h2>185 Misinterpretations in Islam</h2><p class='by'>by Debartho Gupta · English</p><p>Answers to 185 harmful misreadings of Islam, using only the Quran and sound hadith, explained for readers with no background.</p><div class='btns'><a class='btn' href='books/185-misinterpretations/185-Misinterpretations-in-Islam-English.pdf' download>Download full PDF (21 MB)</a><a class='btn alt' href='books/185-misinterpretations/index.html'>Read online</a></div></div></div></div></main><footer>Questions or corrections: <a href='mailto:185misinterpretations@gmail.com'>185misinterpretations@gmail.com</a></footer>
+<script>
+fetch('books.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ const e=s=>String(s??'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
+ document.querySelector('header h1').textContent=d.site_title; document.querySelector('header p').textContent=d.site_subtitle;
+ document.querySelector('.grid').innerHTML=d.books.map(b=>`<div class='book'>${b.cover?`<img src='${e(b.cover)}' alt='Cover of ${e(b.title)}'>`:''}<div class='b'><h2>${e(b.title)}</h2><p class='by'>by ${e(b.author)}${b.language?' · '+e(b.language):''}</p><p>${e(b.description)}</p><div class='btns'><a class='btn' href='${e(b.pdf)}' download>Download full PDF${b.size?' ('+e(b.size)+')':''}</a>${b.read_online?`<a class='btn alt' href='${e(b.read_online)}'>Read online</a>`:''}</div></div></div>`).join('');
+}).catch(()=>{});
+</script></body></html>

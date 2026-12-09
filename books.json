@@ -1,0 +1,17 @@
+{
+  "site_title": "Free Books by Debartho Gupta",
+  "site_subtitle": "Every book here is free to read online or to download in full as one PDF.",
+  "contact": "185misinterpretations@gmail.com",
+  "books": [
+    {
+      "title": "185 Misinterpretations in Islam",
+      "author": "Debartho Gupta",
+      "description": "Answers to 185 harmful misreadings of Islam, using only the Quran and sound hadith, explained for readers with no background.",
+      "language": "English",
+      "pdf": "books/185-misinterpretations/185-Misinterpretations-in-Islam-English.pdf",
+      "size": "21 MB",
+      "cover": "books/185-misinterpretations/cover.jpg",
+      "read_online": "books/185-misinterpretations/index.html"
+    }
+  ]
+}

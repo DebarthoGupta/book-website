@@ -1,0 +1,35 @@
+# Book manager settings. Change the one line marked below to your GitHub name and repository.
+backend:
+  name: github
+  repo: DebarthoGupta/book-website
+  branch: main
+
+media_folder: books/uploads
+public_folder: books/uploads
+
+collections:
+  - name: library
+    label: Library
+    files:
+      - name: books
+        label: Books on the website
+        file: books.json
+        format: json
+        fields:
+          - { name: site_title, label: Website title, widget: string }
+          - { name: site_subtitle, label: Line under the title, widget: string }
+          - { name: contact, label: Contact email, widget: string }
+          - name: books
+            label: Books
+            label_singular: Book
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: author, label: Author, widget: string, default: "Debartho Gupta" }
+              - { name: description, label: Short description, widget: text }
+              - { name: language, label: Language, widget: string, default: "English" }
+              - { name: pdf, label: PDF file (the whole book), widget: file }
+              - { name: size, label: "File size shown on the button (e.g. 21 MB)", widget: string, required: false }
+              - { name: cover, label: Cover picture, widget: image, required: false }
+              - { name: read_online, label: "Read-online link (leave empty if none)", widget: string, required: false }
