@@ -1,13 +1,14 @@
 ADDING BOOKS FROM THE WEBSITE ITSELF
 ====================================
 
-After the one-time setup, you add a book like this:
-  1. Go to  https://YOUR-SITE.netlify.app/admin
-  2. Log in with GitHub.
+You add a book like this:
+  1. Go to  https://debarthogupta.github.io/admin/
+  2. Click "Sign In with Token" and paste your GitHub access token
+     (keep the token private, like a password; you can make a new one on GitHub any time).
   3. Open "Library" > "Books on the website" > "Add Book".
   4. Fill in the title and description, upload the PDF (and a cover picture if you like).
-  5. Click "Publish". About one minute later the book is on the home page,
+  5. Click "Save". About one or two minutes later the book is on the home page,
      with its own "Download full PDF" button.
 
-The one-time setup is done step by step with Claude's help.
-Only someone who can log in to YOUR GitHub account can add or change books.
+The website is hosted free by GitHub Pages. It does not use Netlify.
+Only someone with access to YOUR GitHub account can add or change books.

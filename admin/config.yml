@@ -1,7 +1,7 @@
-# Book manager settings. Change the one line marked below to your GitHub name and repository.
+# Book manager settings (Sveltia CMS, logs in directly with GitHub).
 backend:
   name: github
-  repo: DebarthoGupta/book-website
+  repo: DebarthoGupta/DebarthoGupta.github.io
   branch: main
 
 media_folder: books/uploads
